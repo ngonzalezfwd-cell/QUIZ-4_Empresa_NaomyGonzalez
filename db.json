@@ -1,0 +1,83 @@
+{
+  "Empresa": [
+    {
+      "id": "1",
+      "nombre": "ByteCraft Technologies",
+      "departamentos": [
+        "Desarrollo",
+        "Diseño",
+        "Recursos Humanos"
+      ]
+    }
+  ],
+  "Departamento": [
+    {
+      "nombre": "Desarrollo",
+      "empleados": [
+        {
+          "nombre": "Ana",
+          "apellido": "López",
+          "email": "ana.lopez@bytecraft.com",
+          "telefono": "555-0101",
+          "puesto": "Frontend Developer"
+        },
+        {
+          "nombre": "Naomy",
+          "apellido": "Gonzalez",
+          "email": "ngonzalezfwd@gmail.com",
+          "telefono": "48384734",
+          "puesto": "si",
+          "id": "4oGBfY4"
+        }
+      ],
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "nombre": "Diseño",
+      "empleados": [
+        {
+          "nombre": "Marcos",
+          "apellido": "Rivas",
+          "email": "m.rivas@bytecraft.com",
+          "telefono": "555-0102",
+          "puesto": "UI/UX Designer"
+        }
+      ]
+    }
+  ],
+  "Empleado": [
+    {
+      "id": "1",
+      "nombre": "Ana",
+      "apellido": "López",
+      "email": "ana.lopez@bytecraft.com",
+      "telefono": "555-0101",
+      "puesto": "Frontend Developer"
+    },
+    {
+      "id": "2",
+      "nombre": "Marcos",
+      "apellido": "Rivas",
+      "email": "m.rivas@bytecraft.com",
+      "telefono": "555-0102",
+      "puesto": "UI/UX Designer"
+    },
+    {
+      "id": "3",
+      "nombre": "Sofía",
+      "apellido": "Méndez",
+      "email": "s.mendez@bytecraft.com",
+      "telefono": "555-0103",
+      "puesto": "Talent Acquisiton"
+    },
+    {
+      "nombre": "Naomy",
+      "apellido": "Gonzalez",
+      "email": "ngonzalezfwd@gmail.com",
+      "telefono": "48384734",
+      "puesto": "si",
+      "id": "4oGBfY4"
+    }
+  ]
+}

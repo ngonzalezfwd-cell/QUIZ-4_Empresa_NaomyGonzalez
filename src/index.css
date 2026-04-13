@@ -1,0 +1,355 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f3f4f6; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; 
+}
+
+.Menu {
+    display: flex;
+    gap: 40px;
+    padding: 70px;
+    background-color: #ffffff; 
+    border-radius: 20px; 
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.233); 
+}
+
+.Menu div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.Menu button {
+    width: 300px; 
+    padding: 20px;
+    background-color: #4f46e5; 
+    color: white;
+    font-size: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease; 
+    box-shadow: 0 4px 6px rgba(78, 70, 229, 0.308);
+}
+
+.Menu button:hover {
+    background-color: #4338ca; 
+    transform: translateY(-3px); 
+    box-shadow: 0 8px 15px rgba(79, 70, 229, 0.3); 
+}
+
+/* ESTILOS PARA EL FORMULARIO FLOTANTE (MODAL) */
+.Formulario {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5); /* Fondo semitransparente oscuro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.Bloque {
+    background-color: white;
+    padding: 40px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 400px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    gap: 15px;
+}
+
+.Bloque h2 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+.Bloque label {
+    align-self: flex-start;
+    font-weight: 500;
+    color: #555;
+}
+
+.Bloque input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+    transition: border 0.3s;
+}
+
+.Bloque select {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+    transition: border 0.3s;
+}
+
+.Bloque input:focus {
+    border-color: #4f46e5;
+}
+
+/* Botones dentro del formulario */
+.Bloque button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.2s;
+    font-weight: 500;
+}
+
+.Cancelar {
+    background-color: #f3f4f6;
+    color: #333;
+}
+
+.Cancelar:hover {
+    background-color: #e5e7eb;
+}
+
+.Guardar {
+    background-color: #10b981; /* Verde esmeralda para guardar */
+    color: white;
+}
+
+.Guardar:hover {
+    background-color: #059669;
+}
+
+/* ESTILOS PARA LA LISTA DE DEPARTAMENTOS */
+.DepartamentosLista {
+    margin-top: 40px;
+    width: 100%;
+    max-width: 800px;
+}
+
+.DepartamentosLista h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.DepartamentosContenedor {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.DepartamentoCard {
+    padding: 20px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.DepartamentoCard h3 {
+    color: #4f46e5;
+}
+
+.DepartamentoCard .Desc {
+    color: #555;
+    margin-top: 5px;
+}
+
+.DepartamentoCard .Emp {
+    font-size: 14px;
+    color: #888;
+    margin-top: 10px;
+}
+
+.FormularioBotones {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* ========================================= */
+/* ESTILOS PREMIUM PARA PANEL DE EMPRESA     */
+/* ========================================= */
+
+.DepartamentosLista {
+    margin-top: 50px;
+    width: 100%;
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+/* Encabezado y Estadísticas */
+.EmpresaHeader {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    text-align: center;
+}
+
+.EmpresaHeader h2 {
+    font-size: 26px;
+    color: #1f2937;
+    margin-bottom: 25px;
+}
+
+.EmpresaStats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.StatBox {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    padding: 15px 30px;
+    border-radius: 12px;
+    min-width: 150px;
+}
+
+.StatBox h4 {
+    font-size: 13px;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.StatBox .StatNum {
+    font-size: 32px;
+    font-weight: 600;
+    color: #4f46e5;
+    margin-top: 5px;
+}
+
+/* Grid de Departamentos */
+.DepartamentosContenedor {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    gap: 25px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.DepartamentoCard {
+    padding: 25px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid transparent;
+}
+
+.DepartamentoCard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(79, 70, 229, 0.15);
+    border-color: #e0e7ff;
+}
+
+.CardHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #f1f5f9;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+.CardHeader h3 {
+    color: #1e293b;
+    font-size: 18px;
+}
+
+.CardHeader .Badge {
+    background-color: #fee2e2;
+    color: #ef4444;
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.DepartamentoCard .Desc {
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+/* Tarjetas internas de Empleados */
+.EmpleadosGrid {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.EmpleadoItem {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #f8fafc;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.EmpleadoItem .Avatar {
+    font-size: 20px;
+    background: #e0e7ff;
+    padding: 8px;
+    border-radius: 50%;
+}
+
+.EmpInfo {
+    display: flex;
+    flex-direction: column;
+}
+
+.EmpNombre {
+    font-weight: 600;
+    color: #334155;
+    font-size: 15px;
+}
+
+.EmpPuesto {
+    color: #8b5cf6; /* Morado bonito */
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.EmptyState {
+    text-align: center;
+    padding: 40px;
+    background: white;
+    border-radius: 12px;
+    color: #94a3b8;
+    border: 2px dashed #cbd5e1;
+}
